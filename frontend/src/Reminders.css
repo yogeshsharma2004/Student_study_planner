@@ -1,0 +1,191 @@
+/* .reminders-container {
+  padding: 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.reminder-section {
+  background: #f8f9fa;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.reminder-section h2 {
+  margin-bottom: 10px;
+}
+
+.reminder-section input {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.reminder-section button {
+  background-color: #4cafef;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.reminder-section button:hover {
+  background-color: #3c9cdc;
+}
+
+.break-alert {
+  color: #e74c3c;
+  font-weight: bold;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  padding: 5px 0;
+} */
+/* Reminders.css */
+
+.reminders-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.reminders-container h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  color: #333;
+}
+
+/* Each Section */
+.reminder-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  background: #f9fafc;
+  transition: 0.3s ease;
+}
+
+.reminder-section:hover {
+  background: #f3f6ff;
+  transform: translateY(-2px);
+}
+
+.reminder-section h2 {
+  margin-bottom: 1rem;
+  color: #444;
+  font-size: 1.3rem;
+}
+
+/* Inputs */
+.reminder-section input {
+  padding: 0.6rem 1rem;
+  margin: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.reminder-section input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.3);
+}
+
+.reminder-section button {
+  padding: 0.6rem 1.2rem;
+  margin-top: 0.5rem;
+  border: none;
+  border-radius: 8px;
+  background: #4a90e2;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reminder-section button:hover {
+  background: #357abd;
+}
+
+/* Task List */
+.reminder-section ul {
+  margin-top: 1rem;
+  padding-left: 1.2rem;
+}
+
+.reminder-section li {
+  padding: 0.5rem 0;
+  font-size: 1rem;
+  color: #333;
+  list-style-type: "📌 ";
+}
+
+/* Exam Countdown */
+.countdown-display {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2d7a2d;
+}
+
+/* Break Countdown */
+.break-countdown {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e67e22;
+}
+
+/* Break Pop-up */
+.break-popup {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffefc5;
+  border: 2px solid #f39c12;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #d35400;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.5s ease;
+  z-index: 9999;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -30%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}

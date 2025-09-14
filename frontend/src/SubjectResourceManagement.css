@@ -1,0 +1,136 @@
+
+.subject-resource-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: auto;
+}
+
+.sr-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.sr-header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.sr-section {
+  margin-bottom: 30px;
+  background: #fdfdfd;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.input-area input[type="text"],
+.input-area input[type="file"] {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.input-area button {
+  padding: 8px 14px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.input-area button:hover {
+  background: #357ab8;
+}
+
+.subject-block, .topic-block {
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.subject-block h3, .topic-block h3 {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.subject-block ul, .topic-block ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.subject-block li, .topic-block li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 5px 0;
+  background: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #eee;
+}
+
+.subject-block li a, .topic-block li a {
+  color: #4a90e2;
+  text-decoration: none;
+}
+
+.subject-block li button,
+.topic-block li button {
+  background: #ff5c5c;
+  border: none;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.flashcards {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.flashcard {
+  background: #fefefe;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 12px;
+  width: 200px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.flashcard h4 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.flashcard p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.flashcard button {
+  background: #ff5c5c;
+  border: none;
+  color: white;
+  padding: 5px 8px;
+  border-radius: 6px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+

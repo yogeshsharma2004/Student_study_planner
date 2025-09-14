@@ -1,0 +1,218 @@
+/* ======== General Container ======== */
+.task-management-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* ======== Header ======== */
+.task-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.task-header h1 {
+  font-size: 2rem;
+  color: #4a90e2;
+}
+
+.task-header p {
+  font-size: 1rem;
+  color: #666;
+}
+
+/* ======== Task Form ======== */
+.task-form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 30px;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.task-form input,
+.task-form textarea,
+.task-form select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.task-form input:focus,
+.task-form textarea:focus,
+.task-form select:focus {
+  border-color: #4a90e2;
+}
+
+.task-form textarea {
+  resize: none;
+  min-height: 60px;
+}
+
+.task-form button {
+  padding: 10px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.task-form button:hover {
+  background: #3a78c2;
+}
+
+/* ======== Task List ======== */
+.task-list {
+  display: grid;
+  gap: 15px;
+}
+
+.no-tasks {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+}
+
+/* ======== Task Card ======== */
+.task-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  animation: fadeIn 0.3s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+/* Completed Task Style */
+.task-card.completed {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+/* ======== Task Info ======== */
+.task-info h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.task-info p {
+  margin: 5px 0;
+  color: #555;
+}
+
+/* ======== Priority Colors ======== */
+.priority {
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.priority.high {
+  background: #ffcccc;
+  color: #cc0000;
+}
+
+.priority.medium {
+  background: #ffe4b3;
+  color: #b37400;
+}
+
+.priority.low {
+  background: #d6f5d6;
+  color: #267326;
+}
+
+/* ======== Overdue ======== */
+.overdue {
+  color: #ff0000;
+  font-weight: bold;
+  margin-left: 8px;
+}
+
+/* ======== Actions ======== */
+.task-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.task-actions button {
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.task-actions button:nth-child(1) {
+  background: #28a745;
+  color: white;
+}
+
+.task-actions button:nth-child(1):hover {
+  background: #218838;
+}
+
+.task-actions button:nth-child(2) {
+  background: #ffc107;
+  color: black;
+}
+
+.task-actions button:nth-child(2):hover {
+  background: #e0a800;
+}
+
+.task-actions button:nth-child(3) {
+  background: #dc3545;
+  color: white;
+}
+
+.task-actions button:nth-child(3):hover {
+  background: #c82333;
+}
+
+/* ======== Animations ======== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ======== Responsive ======== */
+@media (max-width: 600px) {
+  .task-card {
+    flex-direction: column;
+  }
+
+  .task-actions {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+  }
+}

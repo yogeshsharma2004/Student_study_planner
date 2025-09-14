@@ -1,0 +1,85 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Apply this to your form page CSS */
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: Arial, sans-serif !important;;
+  background-color: #f9f9f9 !important;;
+  height: 100vh !important; /* Full height */
+  display: flex;
+  justify-content: center !important; /* Horizontal center */
+  align-items: center !important; /* Vertical center */
+}
+
+form {
+  background: white !important;
+  padding: 20px 30px !important;
+  border-radius: 10px !important;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1) !important;
+  text-align: left;
+}
+
+form input {
+  display: block !important;
+  width: 100% !important;
+  padding: 8px !important;
+  margin: 8px 0 !important;
+  border-radius: 5px !important;
+  border: 1px solid #ccc !important;
+}
+
+form button {
+  padding: 8px 15px !important;
+  border: none !important;
+  background-color: #333!important;
+  color: white !important;
+  border-radius: 5px !important;
+  cursor: pointer !important;
+}
+
+form button:hover {
+  background-color: #555 !important;
+}
+
